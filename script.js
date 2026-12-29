@@ -25,8 +25,8 @@ const SOFTWARE_CATALOG = [
     name: "NX PRINT-PRO",
     version: "v1.0.7",
     platform: "Windows 10 / 11 (.exe)",
-    fileSize: "64-bit Setup", // <-- Upload කළාම ඇත්ත size එක දාන්න (උදා: "52 MB")
-    downloadUrl: "", // <-- NX PRINT-PRO GitHub Release link එක මෙතනට paste කරන්න
+    fileSize: "134 MB",
+    downloadUrl: "https://github.com/nxpro-lk/nxpro-lk.github.io/releases/download/v1.0/NX_PRINT_PRO_Setup_v1.0.7.exe",
     categories: ["windows", "print"],
     accent: "cyan",
     iconType: "printer-spark",
@@ -162,7 +162,7 @@ const SOFTWARE_CATALOG = [
     version: "v1.1",
     platform: "Windows 10 / 11 (.exe)",
     fileSize: "144 MB",
-    downloadUrl: "", // <-- NX PRINT MANAGER GitHub Release link එක මෙතනට paste කරන්න
+    downloadUrl: "https://github.com/nxpro-lk/nxpro-lk.github.io/releases/download/v1.0/NX_Print_Manager_Setup_v1.1.exe",
     categories: ["windows", "management"],
     accent: "emerald",
     iconType: "shop-manager",
