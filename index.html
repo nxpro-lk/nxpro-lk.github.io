@@ -1,0 +1,476 @@
+<!DOCTYPE html>
+<html lang="si">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>NX Softwares — Official Software Download Hub</title>
+  <meta
+    name="description"
+    content="NX PRINT-PRO සහ NX PRINT MANAGER — Print Shop, Press හා Communication ව්‍යාපාර සඳහා අංගසම්පූර්ණ Windows Desktop මෘදුකාංග Download Hub."
+  />
+  <meta name="theme-color" content="#070b14" />
+
+  <!-- Inline SVG Favicon -->
+  <link
+    rel="icon"
+    type="image/svg+xml"
+    href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0%25' stop-color='%2306b6d4'/%3E%3Cstop offset='100%25' stop-color='%233b82f6'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='64' height='64' rx='16' fill='url(%23g)'/%3E%3Ctext x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' fill='white' font-family='Arial,sans-serif' font-weight='800' font-size='28'%3ENX%3C/text%3E%3C/svg%3E"
+  />
+
+  <!-- Google Fonts: Crisp Sinhala + Modern Latin + Mono -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;600&family=Noto+Sans+Sinhala:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap"
+    rel="stylesheet"
+  />
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Subtle Ambient Background Glow -->
+  <div class="bg-grid" aria-hidden="true"></div>
+  <div class="bg-orb bg-orb-1" aria-hidden="true"></div>
+  <div class="bg-orb bg-orb-2" aria-hidden="true"></div>
+
+  <!-- Sticky Navigation -->
+  <header class="navbar" id="navbar">
+    <div class="container nav-inner">
+      <a href="#top" class="brand" aria-label="NX Softwares Home">
+        <span class="brand-mark">NX</span>
+        <span class="brand-text">
+          <strong id="brandNameText">NX Softwares</strong>
+          <small data-i18n="brand_sub">Official Download Hub</small>
+        </span>
+      </a>
+
+      <nav class="nav-links" id="navLinks" aria-label="Primary Navigation">
+        <a href="#softwares" data-i18n="nav_softwares">මෘදුකාංග</a>
+        <a href="#ecosystem" data-i18n="nav_ecosystem">NX Ecosystem</a>
+        <a href="#how-to" data-i18n="nav_howto">Install & Upgrade</a>
+        <a href="#contact" data-i18n="nav_contact">සම්බන්ධ වන්න</a>
+      </nav>
+
+      <div class="nav-actions">
+        <div class="lang-switch" role="group" aria-label="Language Switcher">
+          <button type="button" class="lang-btn active" data-lang="si">සිංහල</button>
+          <button type="button" class="lang-btn" data-lang="en">EN</button>
+        </div>
+
+        <a
+          id="navWhatsappBtn"
+          href="https://wa.me/94766000059"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="btn btn-whatsapp btn-sm nav-wa-btn"
+        >
+          <svg class="icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <path d="M12.03 2C6.5 2 2.02 6.48 2.02 12c0 1.94.56 3.76 1.52 5.3L2 22l4.84-1.5A9.95 9.95 0 0 0 12.03 22C17.55 22 22 17.52 22 12S17.55 2 12.03 2zm5.82 14.12c-.25.7-1.45 1.34-2.01 1.42-.52.08-1.18.11-1.91-.12-.44-.14-1.01-.33-1.74-.65-3.06-1.32-5.06-4.42-5.21-4.62-.15-.2-1.24-1.65-1.24-3.15s.78-2.24 1.06-2.55c.28-.31.61-.39.81-.39.2 0 .41.01.59.01.19.01.44-.07.69.53.25.6.86 2.1.94 2.25.08.15.13.33.02.53-.1.2-.15.33-.31.51-.15.18-.32.4-.46.54-.15.15-.31.32-.13.62.18.31.79 1.3 1.7 2.11 1.17 1.04 2.15 1.37 2.46 1.52.31.15.48.13.66-.08.18-.2.76-.89.96-1.19.2-.31.41-.25.69-.15.28.1 1.78.84 2.09.99.31.15.51.23.59.36.07.12.07.73-.18 1.43z"/>
+          </svg>
+          <span>WhatsApp</span>
+        </a>
+
+        <button
+          type="button"
+          class="mobile-menu-btn"
+          id="mobileMenuBtn"
+          aria-label="Toggle Menu"
+          aria-expanded="false"
+        >
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- Hero Section -->
+    <section class="hero">
+      <div class="container hero-inner">
+        <div class="hero-badge">
+          <span class="pulse-dot" aria-hidden="true"></span>
+          <span data-i18n="hero_badge">Print Shop, Press & Communication සඳහා Smart Windows මෘදුකාංග</span>
+        </div>
+
+        <h1 class="hero-title" id="heroTitle">
+          ඔබේ මුද්‍රණ ව්‍යාපාරය වේගවත් කරන
+          <span class="gradient-text">NX Softwares</span>
+        </h1>
+
+        <p class="hero-desc" data-i18n="hero_desc">
+          Print Production, Auto-Pricing, Billing, Photo & Label Printing සිට 100% Auto-WhatsApp පණිවිඩ දක්වා — ඔබට අවශ්‍ය නිල Windows මෘදුකාංග කෙලින්ම මෙතනින් ඩවුන්ලෝඩ් කරගන්න.
+        </p>
+
+        <div class="hero-cta">
+          <a href="#softwares" class="btn btn-primary btn-lg">
+            <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4" />
+              <polyline points="7 10 12 15 17 10" />
+              <line x1="12" y1="15" x2="12" y2="3" />
+            </svg>
+            <span data-i18n="hero_cta_primary">මෘදුකාංග ඩවුන්ලෝඩ් කරන්න</span>
+          </a>
+
+          <a
+            id="heroWhatsappBtn"
+            href="https://wa.me/94766000059"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="btn btn-secondary btn-lg"
+          >
+            <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z" />
+            </svg>
+            <span data-i18n="hero_cta_demo">Demo / වැඩි විස්තර (076 600 0059)</span>
+          </a>
+        </div>
+
+        <div class="hero-stats">
+          <div class="stat-pill">
+            <span class="stat-icon" aria-hidden="true">💻</span>
+            <div>
+              <strong>Windows 10 / 11</strong>
+              <span data-i18n="stat_win">Desktop Apps</span>
+            </div>
+          </div>
+          <div class="stat-pill">
+            <span class="stat-icon" aria-hidden="true">⚡</span>
+            <div>
+              <strong data-i18n="stat_offline_title">100% Offline</strong>
+              <span data-i18n="stat_offline_sub">වේගවත් හා ආරක්ෂිතයි</span>
+            </div>
+          </div>
+          <div class="stat-pill">
+            <span class="stat-icon" aria-hidden="true">💬</span>
+            <div>
+              <strong data-i18n="stat_wa_title">Auto-WhatsApp</strong>
+              <span data-i18n="stat_wa_sub">ස්වයංක්‍රීය පණිවිඩ</span>
+            </div>
+          </div>
+          <div class="stat-pill">
+            <span class="stat-icon" aria-hidden="true">🔒</span>
+            <div>
+              <strong data-i18n="stat_direct_title">Direct Links</strong>
+              <span data-i18n="stat_direct_sub">නිල ඩවුන්ලෝඩ් පහසුව</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Softwares Catalog Section -->
+    <section class="section" id="softwares">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="section-eyebrow" data-i18n="catalog_eyebrow">OFFICIAL RELEASES</span>
+            <h2 class="section-title" data-i18n="catalog_title">අපගේ නිල මෘදුකාංග</h2>
+            <p class="section-subtitle" data-i18n="catalog_subtitle">
+              ඔබට අවශ්‍ය මෘදුකාංගය තෝරා එහි සම්පූර්ණ විස්තර බලා කෙලින්ම ඩවුන්ලෝඩ් කරගන්න.
+            </p>
+          </div>
+          <div class="results-badge" id="resultsCount" aria-live="polite"></div>
+        </div>
+
+        <!-- Search & Category Filters -->
+        <div class="controls-bar">
+          <div class="search-box">
+            <svg class="search-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle cx="11" cy="11" r="8" />
+              <line x1="21" y1="21" x2="16.65" y2="16.65" />
+            </svg>
+            <input
+              type="search"
+              id="searchInput"
+              placeholder="මෘදුකාංගය හෝ පහසුකම සොයන්න (උදා: PDF, Bill Book, WhatsApp, CV)..."
+              autocomplete="off"
+            />
+            <button type="button" id="clearSearchBtn" class="clear-btn hidden" aria-label="Clear search">
+              ✕
+            </button>
+          </div>
+
+          <div class="filter-group" id="filterGroup" role="tablist" aria-label="Category Filters">
+            <button type="button" class="filter-btn active" data-filter="all" data-i18n="filter_all">සියල්ල</button>
+            <button type="button" class="filter-btn" data-filter="windows" data-i18n="filter_windows">Windows</button>
+            <button type="button" class="filter-btn" data-filter="print" data-i18n="filter_print">Print & Design</button>
+            <button type="button" class="filter-btn" data-filter="management" data-i18n="filter_management">Shop Management</button>
+          </div>
+        </div>
+
+        <!-- Dynamic Software Cards Grid -->
+        <div class="software-grid" id="softwareGrid"></div>
+
+        <!-- Empty Search State -->
+        <div class="empty-state hidden" id="emptyState">
+          <div class="empty-icon" aria-hidden="true">🔍</div>
+          <h3 data-i18n="empty_title">ගැලපෙන මෘදුකාංගයක් හමු නොවුණි</h3>
+          <p data-i18n="empty_desc">වෙනත් වචනයකින් සොයා බලන්න, නැත්නම් සියලුම මෘදුකාංග බැලීමට Filter එක ඉවත් කරන්න.</p>
+          <button type="button" class="btn btn-secondary" id="resetFiltersBtn" data-i18n="empty_reset">
+            සියල්ල පෙන්වන්න
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- NX Ecosystem Synergy Banner -->
+    <section class="section section-compact" id="ecosystem">
+      <div class="container">
+        <div class="synergy-card">
+          <div class="synergy-badge">
+            <span>💡</span>
+            <span data-i18n="synergy_badge">NX ECOSYSTEM ADVANTAGE</span>
+          </div>
+          <div class="synergy-content">
+            <div class="synergy-text">
+              <h2 data-i18n="synergy_title">App දෙකම එකට භාවිතා කරන විට වැඩ තවත් පහසුයි!</h2>
+              <p data-i18n="synergy_desc">
+                <strong>NX PRINT-PRO</strong> සහ <strong>NX PRINT MANAGER</strong> දෙකම එකම පරිගණකයේ භාවිතා කරන විට, එකම WhatsApp Login එක App දෙකටම Auto-Share වේ. Production Printing සිට Shop Management, Billing සහ Customer WhatsApp Updates දක්වා මුළු ව්‍යාපාරයම එකම පද්ධතියකින් පාලනය කරන්න.
+              </p>
+            </div>
+            <div class="synergy-flow" aria-hidden="true">
+              <div class="flow-chip flow-cyan">NX PRINT-PRO</div>
+              <div class="flow-connector">
+                <span>⚡</span>
+                <small data-i18n="synergy_sync">Shared WhatsApp</small>
+              </div>
+              <div class="flow-chip flow-emerald">NX PRINT MANAGER</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- How to Download, Install & Upgrade -->
+    <section class="section" id="how-to">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="section-eyebrow" data-i18n="howto_eyebrow">INSTALL & UPGRADE GUIDE</span>
+            <h2 class="section-title" data-i18n="howto_title">Install හා Upgrade කරගන්නා ආකාරය</h2>
+            <p class="section-subtitle" data-i18n="howto_subtitle">
+              අලුතින් Install කරන අයටත්, පරණ Version එකක් දැනටමත් භාවිතා කරන අයටත් සරල පියවර 3න් වැඩේ කරගන්න පුළුවන්.
+            </p>
+          </div>
+
+          <!-- Guide Mode Tabs -->
+          <div class="guide-tabs" id="guideTabs" role="tablist" aria-label="Install or Upgrade Guide">
+            <button
+              type="button"
+              class="guide-tab-btn active"
+              data-guide="install"
+              role="tab"
+              aria-selected="true"
+              data-i18n="guide_tab_install"
+            >
+              🆕 අලුතින් Install කිරීම
+            </button>
+            <button
+              type="button"
+              class="guide-tab-btn"
+              data-guide="upgrade"
+              role="tab"
+              aria-selected="false"
+              data-i18n="guide_tab_upgrade"
+            >
+              ⬆️ අලුත් Version එකට Upgrade කිරීම
+            </button>
+          </div>
+        </div>
+
+        <!-- Panel 1: New Install -->
+        <div class="guide-panel" id="guideInstallPanel" role="tabpanel">
+          <div class="steps-grid">
+            <article class="step-card">
+              <span class="step-num">01</span>
+              <h3 data-i18n="step1_title">මෘදුකාංගය තෝරා ඩවුන්ලෝඩ් කරන්න</h3>
+              <p data-i18n="step1_desc">
+                ඉහත ඇති ඔබට අවශ්‍ය මෘදුකාංගයේ "ඩවුන්ලෝඩ් කරන්න" බොත්තම ඔබා Setup ගොනුව ඔබේ පරිගණකයට ලබාගන්න.
+              </p>
+            </article>
+
+            <article class="step-card">
+              <span class="step-num">02</span>
+              <h3 data-i18n="step2_title">Install කර Open කරන්න</h3>
+              <p data-i18n="step2_desc">
+                ඩවුන්ලෝඩ් වූ Setup file (.exe) එක Double-Click කර සාමාන්‍ය Windows මෘදුකාංගයක් ලෙස Install කරගන්න.
+              </p>
+            </article>
+
+            <article class="step-card">
+              <span class="step-num">03</span>
+              <h3 data-i18n="step3_title">Windows SmartScreen පණිවිඩයක් ආවොත්?</h3>
+              <p data-i18n="step3_desc">
+                පළමු වරට Run කිරීමේදී Windows ආරක්ෂක පණිවිඩයක් පෙන්වූවොත්, <strong>More info → Run anyway</strong> ඔබා ආරක්ෂිතව ඉදිරියට යන්න.
+              </p>
+            </article>
+          </div>
+        </div>
+
+        <!-- Panel 2: Upgrade Existing App -->
+        <div class="guide-panel hidden" id="guideUpgradePanel" role="tabpanel">
+          <div class="steps-grid">
+            <article class="step-card step-card-upgrade">
+              <span class="step-num step-num-emerald">01</span>
+              <h3 data-i18n="up_step1_title">App එක Close කර Backup එකක් ගන්න</h3>
+              <p data-i18n="up_step1_desc">
+                Upgrade කිරීමට පෙර දැනට ධාවනය වන App එක සම්පූර්ණයෙන්ම Close කරන්න. ආරක්ෂාව සඳහා මුලින්ම Backup එකක් ගෙන තබන්න (විශේෂයෙන් NX PRINT MANAGER හි 1-Click Backup පහසුව).
+              </p>
+            </article>
+
+            <article class="step-card step-card-upgrade">
+              <span class="step-num step-num-emerald">02</span>
+              <h3 data-i18n="up_step2_title">Uninstall නොකර අලුත් Setup එක Run කරන්න</h3>
+              <p data-i18n="up_step2_desc">
+                <strong>පරණ Version එක Uninstall කරන්න එපා!</strong> ඉහත ඇති අලුත්ම Setup (.exe) ගොනුව Download කර කෙලින්ම Double-Click කර Run කරන්න — පරණ Data හා Settings මැකෙන්නේ නැතුව Upgrade වේ.
+              </p>
+            </article>
+
+            <article class="step-card step-card-upgrade">
+              <span class="step-num step-num-emerald">03</span>
+              <h3 data-i18n="up_step3_title">සාමාන්‍ය පරිදි Open කර වැඩ කරන්න</h3>
+              <p data-i18n="up_step3_desc">
+                Upgrade අවසන් වූ පසු App එක Open කරන්න. ඔබගේ <strong>License / Activation එක ආයෙත් දාන්න අවශ්‍ය නැත</strong> — එය ස්වයංක්‍රීයව (Auto) එලෙසම පවතී!
+              </p>
+            </article>
+          </div>
+
+          <div class="upgrade-assurance">
+            <div class="assurance-item">
+              <span class="assurance-icon" aria-hidden="true">🚫</span>
+              <span data-i18n="up_note_1">පරණ Version එක Uninstall කරන්න එපා</span>
+            </div>
+            <div class="assurance-item">
+              <span class="assurance-icon" aria-hidden="true">💾</span>
+              <span data-i18n="up_note_2">ඔබගේ Data & Settings ආරක්ෂිතව පවතී</span>
+            </div>
+            <div class="assurance-item">
+              <span class="assurance-icon" aria-hidden="true">🔑</span>
+              <span data-i18n="up_note_3">License / Activation Auto රැඳී පවතී</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact / Support Section -->
+    <section class="section" id="contact">
+      <div class="container">
+        <div class="contact-card">
+          <div class="contact-info">
+            <span class="section-eyebrow" data-i18n="contact_eyebrow">DEMO & SUPPORT</span>
+            <h2 data-i18n="contact_title">වැඩි විස්තර, Demo එකක් හෝ සහය සඳහා අමතන්න</h2>
+            <p data-i18n="contact_desc">
+              ඔබේ Print Shop / Press / Communication ආයතනයට මෘදුකාංග ලබාගැනීමට, Demo එකක් බැලීමට හෝ තාක්ෂණික සහය සඳහා දැන්ම WhatsApp පණිවිඩයක් එවන්න හෝ ඇමතුමක් ලබාදෙන්න.
+            </p>
+          </div>
+
+          <div class="contact-actions">
+            <a
+              id="contactWhatsappBtn"
+              href="https://wa.me/94766000059"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn btn-whatsapp btn-lg"
+            >
+              <svg class="icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M12.03 2C6.5 2 2.02 6.48 2.02 12c0 1.94.56 3.76 1.52 5.3L2 22l4.84-1.5A9.95 9.95 0 0 0 12.03 22C17.55 22 22 17.52 22 12S17.55 2 12.03 2zm5.82 14.12c-.25.7-1.45 1.34-2.01 1.42-.52.08-1.18.11-1.91-.12-.44-.14-1.01-.33-1.74-.65-3.06-1.32-5.06-4.42-5.21-4.62-.15-.2-1.24-1.65-1.24-3.15s.78-2.24 1.06-2.55c.28-.31.61-.39.81-.39.2 0 .41.01.59.01.19.01.44-.07.69.53.25.6.86 2.1.94 2.25.08.15.13.33.02.53-.1.2-.15.33-.31.51-.15.18-.32.4-.46.54-.15.15-.31.32-.13.62.18.31.79 1.3 1.7 2.11 1.17 1.04 2.15 1.37 2.46 1.52.31.15.48.13.66-.08.18-.2.76-.89.96-1.19.2-.31.41-.25.69-.15.28.1 1.78.84 2.09.99.31.15.51.23.59.36.07.12.07.73-.18 1.43z"/>
+              </svg>
+              <span data-i18n="contact_wa_btn">WhatsApp කරන්න</span>
+            </a>
+
+            <a id="contactPhoneBtn" href="tel:+94766000059" class="btn btn-secondary btn-lg">
+              <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z" />
+              </svg>
+              <span id="contactPhoneNumber">076 600 0059</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <span class="brand-mark brand-mark-sm">NX</span>
+        <div>
+          <strong id="footerBrandName">NX Softwares</strong>
+          <p data-i18n="footer_tagline">Smart Windows Solutions for Print Shops & Businesses in Sri Lanka.</p>
+        </div>
+      </div>
+
+      <div class="footer-links">
+        <a id="footerGithubLink" href="#" target="_blank" rel="noopener noreferrer" class="footer-link hidden">
+          <svg class="icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.58.11.79-.25.79-.56 0-.28-.01-1.02-.02-2-3.2.7-3.88-1.54-3.88-1.54-.52-1.33-1.28-1.69-1.28-1.69-1.05-.71.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.76 2.7 1.25 3.36.96.1-.75.4-1.25.73-1.54-2.55-.29-5.24-1.28-5.24-5.69 0-1.26.45-2.28 1.19-3.09-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.18 1.18a11.1 11.1 0 0 1 5.79 0c2.21-1.49 3.18-1.18 3.18-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.83 1.19 3.09 0 4.42-2.69 5.4-5.26 5.68.41.36.78 1.06.78 2.13 0 1.54-.01 2.78-.01 3.16 0 .31.21.67.8.56A11.51 11.51 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5z"/>
+          </svg>
+          <span>GitHub</span>
+        </a>
+        <a id="footerEmailLink" href="#" class="footer-link hidden">
+          <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <rect x="2" y="4" width="20" height="16" rx="2" />
+            <path d="m22 7-10 6L2 7" />
+          </svg>
+          <span id="footerEmailText"></span>
+        </a>
+        <a id="footerWhatsappLink" href="https://wa.me/94766000059" target="_blank" rel="noopener noreferrer" class="footer-link">
+          <span>WhatsApp: 076 600 0059</span>
+        </a>
+      </div>
+
+      <p class="footer-copy">
+        &copy; <span id="currentYear">2026</span> <span id="footerCopyBrand">NX Softwares</span>.
+        <span data-i18n="footer_rights">All rights reserved.</span>
+      </p>
+    </div>
+  </footer>
+
+  <!-- Feature Details Modal -->
+  <div class="modal-backdrop hidden" id="featureModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="modal-panel">
+      <div class="modal-header">
+        <div class="modal-title-wrap">
+          <div class="modal-app-icon" id="modalAppIcon"></div>
+          <div>
+            <div class="modal-meta-row">
+              <h2 id="modalTitle"></h2>
+              <span class="version-pill" id="modalVersion"></span>
+            </div>
+            <p class="modal-subtitle" id="modalSubtitle"></p>
+          </div>
+        </div>
+        <button type="button" class="modal-close" id="modalCloseBtn" aria-label="Close modal">✕</button>
+      </div>
+
+      <div class="modal-body" id="modalBody"></div>
+
+      <div class="modal-footer">
+        <div class="modal-specs" id="modalSpecs"></div>
+        <div class="modal-actions">
+          <a id="modalWhatsappBtn" href="#" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">
+            <span data-i18n="modal_demo_btn">WhatsApp විමසන්න</span>
+          </a>
+          <a id="modalDownloadBtn" href="#" class="btn btn-primary">
+            <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4" />
+              <polyline points="7 10 12 15 17 10" />
+              <line x1="12" y1="15" x2="12" y2="3" />
+            </svg>
+            <span data-i18n="btn_download">ඩවුන්ලෝඩ් කරන්න</span>
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div class="toast hidden" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
